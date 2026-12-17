@@ -226,9 +226,5 @@ We write the report together at the end. To make that quick, each person adds th
 
 Before submission, each person explains their part to the group in five minutes, so that everyone can answer questions about the whole project.
 
-## Still to fill in
+Our set deadline is 27 December 2026.
 
-- [ ] Names for roles 1, 2, 3, 5 and 6
-- [ ] Submission deadline, and a date for each step in the order of work
-- [ ] Which phone and laptop we use for all recordings
-- [ ] Link to the GitHub repository
