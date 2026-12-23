@@ -30,8 +30,10 @@ Tool: Claude Code (Anthropic, model Claude Opus 5.5), December 2026.
   zip into role3_transmitter/ (byte-identical, SHA-256 checked) and removed the
   zip in a normal commit; copied role4_receiver/ and recordings/ without caches
   and plots; made `_take<n>` optional in recording names (default take 1);
-  added .gitignore and a "Repository layout" section to the team README, plus
-  the one agreed edit to decode()'s row in its function table.
+  added .gitignore, .gitattributes (role3_transmitter/output/** -text, so git
+  never converts Role 3's output files) and a "Repository layout" section to
+  the team README, plus the one agreed edit to decode()'s row in its function
+  table.
 * Ran the tests and generated the plots.
 
 ## What the student decided / specified

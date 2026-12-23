@@ -1,0 +1,2 @@
+# Role 3 output files (.wav and test_bits.txt) must stay byte-exact on every machine
+role3_transmitter/output/** -text

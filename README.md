@@ -60,7 +60,7 @@ Each .wav file also starts and ends with 1 second of silence, because some lapto
 | `modulate(bits, rate)` | Role 3 | Bits and symbol rate | Sound samples |
 | `channel(signal, noise)` | Role 1 | Clean samples | Delayed, noisy samples |
 | `estimate_phase(known_part, known_bits)` | Role 5 | Received known bits | Phase in radians |
-| `decode(wav_file, rate)` | Role 4 | A recording | Decoded bits |
+| `decode(wav_file, rate)` | Role 4 | A recording | (bits, text, packets, false_detections); see role4_receiver/README.md |
 
 ### Files
 
@@ -228,3 +228,22 @@ Before submission, each person explains their part to the group in five minutes,
 
 Our set deadline is 27 December 2026.
 
+## Repository layout
+
+| Folder | Owner | Contents |
+| --- | --- | --- |
+| `role3_transmitter/` | Role 3 | `settings.py` (shared settings, imported by the receiver), `transmitter.py`, and `output/`: the three test .wav files, `hi.wav` and `test_bits.txt` |
+| `role4_receiver/` | Role 4 | `receiver.py` with `decode()`, tests and debug plots. The API is described in `role4_receiver/README.md` |
+| `recordings/` | Role 6 | Real phone recordings, named `<place>_<distance>m_<rate>[_hi][_take<n>].wav`, e.g. `quiet_1m_100.wav` or `quiet_1m_100_take2.wav`. Add `_hi` for a recording of `hi.wav`; without `_take<n>` the take is 1 |
+
+## Running the tests
+
+Python 3 with `numpy`, `scipy` and `matplotlib`. From the repository root:
+
+```
+py role4_receiver/test_receiver.py a    # decode Role 3's .wav files directly: expect 0 errors and "Hi"
+py role4_receiver/test_receiver.py b    # simulated channel: BER against noise at 50/100/200 symbols/s
+py role4_receiver/test_receiver.py c    # decode every recording in recordings/
+```
+
+On macOS or Linux, use `python3` instead of `py`.
