@@ -1,0 +1,14 @@
+"""Shared transmitter/receiver parameters."""
+FS = 48000
+FC = 2000
+RATES = (50, 100, 200)
+PREAMBLE_DURATION = 0.1
+CHIRP_F0 = 1000
+CHIRP_F1 = 3000
+KNOWN_BITS = (1, 0, 1, 1, 0, 0, 1, 0)
+DATA_BITS = 50
+PACKET_SILENCE = 0.2
+FILE_SILENCE = 1.0
+AMPLITUDE = 0.8
+SEED = 42
+REPEATS = 3
