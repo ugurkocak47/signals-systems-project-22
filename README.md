@@ -224,7 +224,7 @@ We write the report together at the end. To make that quick, each person adds th
 2. Three or four sentences on what they did and what they found.
 3. A note on where they used AI tools, because the brief requires us to report it.
 
-Before submission, each person explains their part to the group in five minutes, so that everyone can answer questions about the whole project.
+The team will submit one written report. The [QPSK results, figures and AI disclosure](role2_qpsk/REPORT.md) are ready to include in it.
 
 Our set deadline is 27 December 2026.
 
@@ -232,6 +232,7 @@ Our set deadline is 27 December 2026.
 
 | Folder | Owner | Contents |
 | --- | --- | --- |
+| [`role2_qpsk/`](role2_qpsk/README.md) | Role 2 | Coherent QPSK and BPSK simulations, constellation plots, BER data and tests |
 | `role3_transmitter/` | Role 3 | `settings.py` (shared settings, imported by the receiver), `transmitter.py`, and `output/`: the three test .wav files, `hi.wav` and `test_bits.txt` |
 | `role4_receiver/` | Role 4 | `receiver.py` with `decode()`, tests and debug plots. The API is described in `role4_receiver/README.md` |
 | `recordings/` | Role 6 | Real phone recordings, named `<place>_<distance>m_<rate>[_hi][_take<n>].wav`, e.g. `quiet_1m_100.wav` or `quiet_1m_100_take2.wav`. Add `_hi` for a recording of `hi.wav`; without `_take<n>` the take is 1 |
@@ -241,6 +242,8 @@ Our set deadline is 27 December 2026.
 Python 3 with `numpy`, `scipy` and `matplotlib`. From the repository root:
 
 ```
+py role2_qpsk/test_qpsk.py              # check the modem, noise and energy per bit
+py role2_qpsk/verify_results.py         # verify the saved BER and constellation data
 py role4_receiver/test_receiver.py a    # decode Role 3's .wav files directly: expect 0 errors and "Hi"
 py role4_receiver/test_receiver.py b    # simulated channel: BER against noise at 50/100/200 symbols/s
 py role4_receiver/test_receiver.py c    # decode every recording in recordings/
