@@ -1,0 +1,17 @@
+place,distance_m,rate,file,packets_used,ber_as_received,shift_ms,ber_after_shift
+quiet,0.5,50,quiet_0.5m_50_take3.wav,60,0.0,5.5,0.0
+quiet,0.5,100,quiet_0.5m_100_take4.wav,44,0.0045,-0.5,0.0036
+quiet,0.5,200,quiet_0.5m_200_take3.wav,46,0.0361,0.5,0.023
+quiet,1.0,50,quiet_1m_50.wav,35,0.4046,18.5,0.0217
+quiet,1.0,100,quiet_1m_100.wav,41,0.4541,-10.0,0.0254
+quiet,1.0,200,quiet_1m_200.wav,40,0.3675,-30.0,0.4915
+quiet,2.0,50,quiet_2m_50.wav,60,0.5697,25.5,0.0003
+quiet,2.0,100,quiet_2m_100.wav,60,0.3923,21.0,0.082
+quiet,2.0,200,quiet_2m_200.wav,60,0.4923,-10.0,0.3933
+quiet,4.0,50,quiet_4m_50.wav,60,0.0233,-6.0,0.0063
+quiet,4.0,100,quiet_4m_100.wav,51,0.1463,1.0,0.0957
+quiet,4.0,200,quiet_4m_200.wav,36,0.2483,3.5,0.2711
+corridor,0.5,100,corridor_0.5m_100.wav,33,0.2285,9.5,0.0715
+corridor,1.0,100,corridor_1m_100.wav,52,0.0608,1.5,0.0481
+corridor,2.0,100,corridor_2m_100.wav,55,0.1036,1.0,0.1211
+corridor,4.0,100,corridor_4m_100.wav,22,0.2318,8.5,0.0664
