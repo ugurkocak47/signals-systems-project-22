@@ -1,0 +1,7 @@
+50 symbols/s, +60° pilot returned 60.000000°
+100 symbols/s, +60° pilot returned 60.000000°
+200 symbols/s, +60° pilot returned 60.000000°
+50 symbols/s, 0 errors in 3000 bits
+100 symbols/s, 0 errors in 3000 bits
+200 symbols/s, 0 errors in 3000 bits
+Recorded message: 'Hi'
