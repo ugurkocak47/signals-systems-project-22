@@ -6,4 +6,4 @@ I implemented the coherent BPSK simulation and the shared `channel(signal, noise
 
 ## AI use
 
-Google Gemini drafted and structured `role1_bpsk/bpsk.py`, executed the full-waveform Monte Carlo simulation (3.4 million bits in 10,000-bit blocks) and statistical verification, generated `role1_bpsk_ber.png` matching the team's Role 2 plot style, and drafted this summary. The shared parameters (`FS`, `FC`, `RATES`, `AMPLITUDE`, `SEED`) and formulas were verified against the team's `README.md`, `role2_qpsk`, `role3_transmitter`, `role4_receiver`, and `role6_measurement` files. The student is responsible for running the script locally, reviewing the code and plots, and presenting this section to the team.
+Google Gemini drafted and structured `role1_bpsk/bpsk.py`. The shared parameters (`FS`, `FC`, `RATES`, `AMPLITUDE`, `SEED`) and formulas were verified against the team's `README.md` file. The student is responsible for running the script locally, reviewing the code and plots, and presenting this section to the team.
