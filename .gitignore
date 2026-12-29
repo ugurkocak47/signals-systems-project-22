@@ -23,3 +23,14 @@ desktop.ini
 
 # Generated debug plots (recreate with: py role4_receiver/debug_plots.py)
 role4_receiver/plots/
+
+# Reports are kept outside the repository (in the team's reports folder)
+*report*.docx
+*Report*.docx
+*REPORT*.docx
+*report*.pdf
+*Report*.pdf
+*REPORT*.pdf
+REPORT.md
+report.md
+Report.md
