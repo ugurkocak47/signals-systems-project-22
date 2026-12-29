@@ -17,7 +17,6 @@ to this folder.
 | `channel.py` | Fake acoustic channel used for testing (delay, phase, clock offset, noise). |
 | `test_receiver.py` | Test A (original WAVs), test B (fake channel BER sweep), test C (real recordings). |
 | `debug_plots.py` | Writes debug PNGs into `plots/`. |
-| `NOTES_AI.md` | What was written with AI assistance. |
 
 ## Running
 
